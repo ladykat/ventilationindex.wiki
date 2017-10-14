@@ -1,0 +1,1 @@
+The following comes from casual coding sessions or an exploration of a possible complex project.(c) Lady Kat
